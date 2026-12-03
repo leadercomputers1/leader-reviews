@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-01T21:24:39Z",
+ "updated": "2026-12-03T02:34:02Z",
  "rating": 4.9,
- "count": 412,
+ "count": 413,
  "reviews": [
+  {
+   "author": "Dr Leon Bernstein",
+   "rating": 5,
+   "text": "Expert advice! Thank you",
+   "date": "2026-12-02"
+  },
   {
    "author": "Mayron Lahmany",
    "rating": 5,
@@ -176,12 +182,6 @@
    "rating": 5,
    "text": "Quick turn around. Very competent.",
    "date": "2026-02-03"
-  },
-  {
-   "author": "Alan Fischbein",
-   "rating": 5,
-   "text": "Amazing service and very friendly!",
-   "date": "2026-01-29"
   }
  ]
 }
