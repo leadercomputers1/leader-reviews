@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-15T23:22:19Z",
+ "updated": "2026-12-16T14:32:14Z",
  "rating": 4.9,
- "count": 414,
+ "count": 415,
  "reviews": [
+  {
+   "author": "אלישיב רבין",
+   "rating": 5,
+   "text": "חנות מצויינת ושירות טוב",
+   "date": "2026-12-16"
+  },
   {
    "author": "Michael Liben",
    "rating": 5,
@@ -176,12 +182,6 @@
    "rating": 5,
    "text": "The best computer and cell shop in Israel. I highly recommend",
    "date": "2026-02-12"
-  },
-  {
-   "author": "רונן סימן טוב",
-   "rating": 5,
-   "text": "פבל מלידר מחשבים איש מקצוע מעולה ישר והגון ממולץ בחום",
-   "date": "2026-02-08"
   }
  ]
 }
